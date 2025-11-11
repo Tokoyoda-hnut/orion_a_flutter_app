@@ -1,4 +1,4 @@
-package com.example.zodiac_navigator
+package com.star.sign.zodiacapp
 
 import io.flutter.embedding.android.FlutterActivity
 
